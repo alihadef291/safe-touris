@@ -1,0 +1,6 @@
+{
+  "name": "أمان ماب",
+  "description": "خريطة ذكية للسياح تعرض مسارات الأمان الجنائي باللون الأخضر والأصفر والأحمر، تحدد الموقع الحالي وتبحث عن الفنادق والمطاعم القريبة مرتبة حسب أعلى التقييمات.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
